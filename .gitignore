@@ -1,0 +1,18 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+*.dll
+*.ilk
+*.pdb
+
+# LTspice 临时文件
+*.raw
+*.log
+*.fft
+*.op.raw
+
+# 编辑器 / 系统
+.vscode/settings.json
+Thumbs.db
+desktop.ini
